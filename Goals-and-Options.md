@@ -10,7 +10,7 @@ So I decided to roll my own backup, for Linux and hopefully in the near future, 
 
 Some stretch goals:
 
-* Most client computers wander from network to network these days. It would be nice to not attempt backups when the computer was off or the backup target wasn't reachable, and run backups whenever it could reach the target (without the user thinking about it)
+* Most client computers wander from network to network these days. It would be nice not to attempt backups when the computer was off or the backup target wasn't reachable, and run backups whenever it could reach the target (without the user thinking about it)
 * Similar to the above, turning the computer off in the middle of a backup, or taking it off-line, should not cause all sorts of downstream problems. Obviously I won't have a backup, but the next backup should run well, and I should _not_ lose any previous backups
 * Allow the rest of my family to browse their backups and restore files from them
 * Allow some ability to look an incremental changes. Sometimes you don't realize that something's wrong for a few days. It's nice to be able to go back and look at changes, at least for the past week
@@ -19,7 +19,7 @@ One popular solution is to copy one or more file systems on a machine to another
 
 It wasn't obvious to me how to get incremental backups with rsync. Fortunately, Mike Rubel did the [hard work](http://www.mikerubel.org/computers/rsync_snapshots/) for me.
 
-Also not obvious how to provide the robustness on failure -- rsync will probably make sure individual files don't get corrupted, but you won't have a known snapshot in time. This can probably be solved with the strategies to get incrementals to work.
+Also not obvious how to provide the robustness on failure -- rsync makes sure individual files don't get corrupted, but you won't have a known snapshot in time. This can probably be solved with the strategies to get incrementals to work.
 
 Setting up the target is simple, but not trivial, due to the security requirements. I'll have to set up password-less login with ssh.
 
