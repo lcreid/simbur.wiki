@@ -4,7 +4,7 @@ So I decided to roll my own backup, for Linux and hopefully in the near future, 
 * Simple to restore from, or look up what's on the backup. Simple to restore, that is, for me, an old Unix geek
 * Back up without user intervention or really even knowledge that it's happening
 * Back up to my own file server for now, but in such a way that anyone else who provides me with generic storage accessible securely (e.g. ssh or WebDAV) could be a backup target
-* Provide real security: Users can see their back ups, but not change them. Nor can anyone see anything that they wouldn't be able to see if the backup
+* Provide real security: Users can see their back ups, but not change them. Nor can anyone see anything that they wouldn't be able to see if there was no backup
 * Work for both desktop/laptops and servers
 * Require minimal amount of space on the backup target 
 
