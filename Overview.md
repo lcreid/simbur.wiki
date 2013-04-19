@@ -1,1 +1,1 @@
-For a look at why I decided to write yet another backup and restore solution, read my motivation.
+For a look at why I decided to write yet another backup and restore solution, read my [motivation](https://github.com/lcreid/simbur/wiki/Motivation).
