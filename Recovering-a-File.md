@@ -1,0 +1,1 @@
+sudo rsync -v --rsh="ssh -i /etc/simbur/_backup_host__dsa" _backup_user_@_backup_host_:"_file_" .
