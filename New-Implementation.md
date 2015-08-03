@@ -23,4 +23,8 @@ Restore needs to know:
 Restore implies a "backup ls".
 
 # Backup
+The trick about using something like DSM is that I don't want to have to write a package for every possible backup device. The client should be able to set up and talk to a fairly generic `rsync` server and be done with it. Probably a stretch goal given user creation, etc., but whatever.
+
+The is a `--link-dest=DIR` argument to hard link to the directory if the file is unchanged, and a `--compare-dest=DIR` argument to compare against. I think these are supposed to work together to give me the functionality I want without having to build server-side code.
+
 TODO.
