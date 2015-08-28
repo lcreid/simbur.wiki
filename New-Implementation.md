@@ -27,6 +27,13 @@ The trick about using something like DSM is that I don't want to have to write a
 
 The is a `--link-dest=DIR` argument to hard link to the directory if the file is unchanged. `--link-dest`, `--copy-dest`, and `--compare-dest` are mutually exclusive.
 
-`--link-desk` seems to figure out its directory on the machine that's running the `rsync`. Not very useful.
+`--link-dest` seems to figure out its directory on the machine that's running the `rsync`. Not very useful. However, if you use the `--remote-option=--link-dest=...`, then it works.
 
 TODO.
+
+## Permissions
+`--super` and `--fake-super` seem to have no effect on the sending side, with respect to being able to back up a file owned by root and not readable. Running the backup with `sudo` sends the file across and it has the right permissions on the other side, with no special arguments.
+
+Restoring without `sudo` leaves the files as owned by me, and therefore readable! That's not very secure! I expect it's because we're authenticating with `admin` on the receiving end. That's why we can both write it and set it to `root` on the destination, and why it comes back.
+
+Restoring with `sudo` leaves files with the right permissions.
