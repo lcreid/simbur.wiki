@@ -6,4 +6,6 @@ Since it's one account on the server side, there's basically no security across 
 
 I tried adding to `/etc/rsyncd.conf`, and restarted with `restart rsyncd-adapter` and it took my changes. I fear I may have broken the TimeMachine backup, which I don't want to do. 
 
-The `rsync` startup scripts are a bit cryptic, and start an `rsync` that's in `/usr/syno/bin/`. I don't see how their default `rsync` service gets its configuration file, unless they've recompiled with different defaults.
+The `rsync` startup scripts are a bit cryptic, and start an `rsync` that's in `/usr/syno/bin/`. I don't see how their default `rsync` service gets its configuration file, unless they've recompiled with different defaults. [But I really should investigate further. I haven't thoroughly traced the start-up script.]
+
+I believe the owner and permissions on my NetBackup directory were messed up. Certainly the owner, which I reset to `chown root:root /volume1/NetBackup`. The permissions are 000, which is strange but works (I guess if you use root to access it, at least).
