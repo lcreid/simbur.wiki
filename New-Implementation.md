@@ -39,3 +39,5 @@ Restoring without `sudo` leaves the files as owned by me, and therefore readable
 Restoring with `sudo` leaves files with the right permissions.
 
 It's possible that `--fake-super` really does fake being super user, but when you restore, you get the original attributes back. Perhaps the idea is that you copy the files to somewhere with `--fake-super`, then copy them back with super-user privileges to restore the permissions. This would allow different users for each backup, who can't see each other's backups, but can store permissions and owners.
+
+`rsync` reads its `.conf` file every time someone connects to the daemon. I think I only had to restart the daemon the first time I added something to the default `.conf` file.
