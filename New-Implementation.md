@@ -3,7 +3,7 @@ The new implementation is still client server, with the client still doing most 
 
 The motivation is to be able to use my DSM storage box as the server, without messing with its default set-up too much. It comes with an easy to enable `rsync` server already. I suspect that using the `rsync` server approach, rather than `rsync` over `ssh` approach, might solve some of my permission issues. (Although I would still want to use SSH protocol if the backups were over a public network.)
 
-I've also discovered that there's a `--link-dest=DIR` option that does much of the hard-link work.
+I've also discovered that there's a `--link-dest=DIR` option that does much of the hard-link work. It must be specified on the backup destination side. To specify it from the client side, you need you need the `--remote-option=` option. That option is only available in `rsync` 3.1.0 and later. The first Ubuntu or Mint LTS that has that version is 14.04/17.
 
 I'm thinking that the pruning might legitimately be a server task.
 
