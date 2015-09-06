@@ -29,6 +29,8 @@ The is a `--link-dest=DIR` argument to hard link to the directory if the file is
 
 `--link-dest` seems to figure out its directory on the machine that's running the `rsync`. Not very useful. However, if you use the `--remote-option=--link-dest=...`, then it works.
 
+`--delete-missing-args` may be the way to delete the old backups from the client. Deletes a specific name from the destination system, even if file doesn't exist on the source system.
+
 TODO.
 
 ## Permissions
