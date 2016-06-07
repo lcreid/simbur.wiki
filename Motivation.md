@@ -1,4 +1,4 @@
-I've used bacula for about five years to back up various Linux machines, and for a while, some Windows ones. When I started, I used tape and wanted to back up Windows, and bacula was the most mature open-source solution I could find that did both. For backups one thing I really wanted was a solution that's had been truly tried and tested.
+I've used bacula for about five years to back up various Linux machines, and for a while, some Windows ones. When I started, I used tape and wanted to back up Windows, and bacula was the most mature open-source solution I could find that did both. For backups one thing I really wanted was a solution that had been truly tried and tested.
 
 (One thing that always makes me chuckle is that the computer industry calls this challenge "backup", when the real reason we do it is so we can restore files when we have a problem. You run backups every night for a year. You run a restore once a year, or less if you're lucky. Are you sure the restore will work when you need it?)
 
@@ -6,8 +6,8 @@ I've struggled a lot with bacula over the years. It's pretty heavy-weight for wh
 
 I probably wasn't using all the features of bacula that I could have been using. Almost certainly there's a lot more there than there was five years ago when I started. The bacula documentation is great reference documentation, but not good at giving simple cookbook solutions. Learning something new with bacula was always a huge effort for me. I'm at the point now if I'm going to invest the effort to learn new bacula features, perhaps I could better spend the effort learning something else.
 
-A few brief Google sessions showed lots of options, if I were prepared to be Linux-specific. That's okay for me now (I would like to support Mac in the near future. And coincidentally, as I started working on this the Mac user in the house submitted a request for backups.). A lot seem to be focused on home directory backups only. I do enough messing with my system config files that I wanted something I could almost do a bare metal restore from -- at least look up the config file from earlier.
+A few brief Google sessions showed lots of options, if I were prepared to be Linux-specific. That's okay for me now (I would like to support Mac in the near future. And coincidentally, as I started working on this the Mac user in the house submitted a request for backups.). A lot seems to be focused on home directory backups only. I do enough messing with my system config files that I wanted something I could almost do a bare metal restore from -- or at least look up the config file from the backup.
 
 Andrew, the guy who knows more about computers than anyone, [rolled his own backup](http://thesoftwarelife.blogspot.ca/2010/11/giving-up-on-amanda.html) a few years ago. Both he and I are pretty strong believers in don't roll your own when someone else does the job well enough. His thinking was that it was simpler to roll your own than to learn someone else's.
 
-So I'm going to go down the path of rolling my own. Here I describe my approach, and here I describe the implementation.
+So I'm going to go down the path of rolling my own. Here I describe [my goals](Goals-and-Options) and here I describe [the implementation](New-Implementation).
