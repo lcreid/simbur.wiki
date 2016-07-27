@@ -1,1 +1,6 @@
-sudo rsync -v --rsh="ssh -i /etc/simbur/_backup_host_\_dsa" _backup_user_@_backup_host_:"_file_" .
+To restore to a new place:
+```
+mkdir restore
+cd restore
+sudo simbur restore -d . directory
+```
