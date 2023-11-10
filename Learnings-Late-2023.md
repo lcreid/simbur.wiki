@@ -1,0 +1,8 @@
+- I avoided some major crises restoring griefed Minecraft servers with the data from the day before the griefing.
+- By the time one disk dies, the technology of the rest of the box is so old, and the disks were so small, that why would you bother to replace the disk instead of replacing the whole RAID.
+- It was good to have RAID-5 because I didn't lose the old backups. The rest of the disks lasted long enough to get the data off them. I'm glad I didn't bother with RAID-6.
+- Even with just a few boxes, it would be nice to have a central manager that looks after the all the boxes being backed up.
+- Part of the central management would be to:
+  - Ensure the back-ups are run one after the other.
+  - Ensure they don't run on top of each other.
+  - Notify when they're running too long or not running successfully.
