@@ -43,3 +43,13 @@ Restoring with `sudo` leaves files with the right permissions.
 It's possible that `--fake-super` really does fake being super user, but when you restore, you get the original attributes back. Perhaps the idea is that you copy the files to somewhere with `--fake-super`, then copy them back with super-user privileges to restore the permissions. This would allow different users for each backup, who can't see each other's backups, but can store permissions and owners.
 
 `rsync` reads its `.conf` file every time someone connects to the daemon. I think I only had to restart the daemon the first time I added something to the default `.conf` file.
+
+## Configuration
+
+Even though I didn't have a lot of machines using Simbur, when I moved to a new Synology it was tedious to make the configuration changes, specifically the destination, account, and password. I also discovered that I may want to change some of the include and exclude configurations.
+
+Some of this could be handled by new versions of the package:
+
+* Split the configs into a `simbur-client.conf` file and a `simbur-client.d` directory where per-machine configuration lies.
+* Investigate whether further refactoring of the configuration is needed -- maybe the distribution includes some files in `simbur-client.d` or some other way for the site-specific-but-common configuration.
+* A local super-simple `.deb` to configure the site-specific-but-common configuration.
